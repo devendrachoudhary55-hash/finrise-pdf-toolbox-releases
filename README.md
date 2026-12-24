@@ -14,11 +14,10 @@ licence key, which invited users receive by email.
 
 ## Open-source components
 
-The app bundles MuPDF (AGPL-3.0) and Tesseract OCR with its libraries (Apache-2.0,
-LGPL, GPL and permissive licences). Their complete source code is attached to every
-release:
+The app bundles PDFium (BSD-3-Clause / Apache-2.0), qpdf (Apache-2.0) and Tesseract OCR
+with its libraries (Apache-2.0, LGPL, GPL and permissive licences). The complete source
+code of the OCR component is attached to every release:
 
-* `mupdf-1.27.0-source.tar.gz` - MuPDF source
 * `finrise-pdf-toolbox-ocr-sources.zip` - source of the OCR component and its libraries,
   with the build recipes and patches used
 
